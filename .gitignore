@@ -1,0 +1,6 @@
+# Keep unencrypted source and local backups out of the public repository
+our-little-universe.html
+*.local.html
+*.secret.*
+.env
+.env.*
